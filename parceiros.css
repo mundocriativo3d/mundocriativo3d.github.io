@@ -1,0 +1,21 @@
+/* Página de parcerias: mesma identidade do catálogo. */
+.header nav a[aria-current=page]{color:var(--lime);text-decoration:underline;text-underline-offset:7px}
+.partner-hero{display:grid;grid-template-columns:1.3fr 1fr;gap:80px;align-items:center;padding-block:78px}
+.partner-hero h1{font-size:clamp(2.6rem,4.1vw,4.1rem);letter-spacing:-.04em;line-height:1.12}
+.partner-lead{font-size:1.1rem;color:var(--muted);max-width:600px}
+.partner-summary{border:1px solid #647b39;border-radius:20px;padding:36px;background:#191d14}
+.partner-summary h2{font-size:2.4rem}.partner-summary dl{margin:28px 0 0}.partner-summary dl>div{border-top:1px solid var(--line);padding-block:20px}
+.partner-summary dt{font-weight:650;font-size:1.1rem}.partner-summary dd{margin:7px 0 0;color:var(--muted)}
+.summary-note{font-size:.9rem;color:var(--muted);margin:4px 0 0}
+.partner-section{padding-block:64px;border-top:1px solid var(--line)}
+.partner-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.partner-steps article{border-top:2px solid var(--lime);padding-top:24px}.partner-steps h3{font-size:1.25rem}
+.partner-steps p,.terms-list p,.partner-mix p,.partner-terms>div>p:not(.eyebrow){color:var(--muted);margin-bottom:0}
+.partner-terms{border:1px solid var(--line);border-radius:20px;padding:42px;display:grid;grid-template-columns:1fr 1.2fr;gap:70px}
+.partner-terms h2{margin-bottom:24px}.terms-list article+article{margin-top:24px;padding-top:24px;border-top:1px solid var(--line)}.terms-list h3{margin-bottom:10px}
+.partner-mix{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.partner-mix article{border:1px solid #647b39;border-radius:15px;overflow:hidden;background:var(--surface)}
+.partner-mix img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}.partner-mix article>div{padding:24px}.partner-mix h3{font-size:1.25rem;margin-bottom:10px}
+.partner-section .actions{justify-content:center}.closing .partner-lead{margin:0 auto 28px}
+@media(max-width:1000px){.partner-hero{gap:32px}.partner-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.partner-terms{gap:32px}.partner-mix{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.partner-hero{grid-template-columns:1fr;padding-block:42px}.partner-hero h1{font-size:clamp(2.3rem,9vw,3.2rem)}.partner-summary{padding:26px}.partner-section{padding-block:44px}.partner-steps,.partner-mix,.partner-terms{grid-template-columns:1fr}.partner-terms{padding:26px;gap:28px}.header nav{gap:22px}.partner-mix img{max-height:320px}.partner-lead{font-size:1rem}}
